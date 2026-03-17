@@ -1,0 +1,11 @@
+.env
+.next
+node_modules
+dist
+build
+out
+# Logs
+logs
+*.log
+npm-debug.log*
+
